@@ -109,8 +109,24 @@ const PROJECTS_DATA = [
     liveUrl: 'https://chatbot-frontend-n3py.onrender.com',
     githubUrl: 'https://github.com/Astha74550/Chat-Bot',
   },
+   {index: '02',
+    title: 'Astha Portfolio',
+    subtitle: 'Portal-Themed Personal Site',
+    status: 'Completed',
+    accent: '#818cf8',
+    tech: ['React', 'Vite', 'Tailwind CSS', 'Web Audio API'],
+    summary:
+      'This cinematic 2026-style portfolio featuring a scroll-triggered portal zoom, floating bubble hub, cosmic burst transitions, and 3D interactive cards.',
+    highlights: [
+      'Scroll-linked portal hub with particle bursts',
+      '3D holographic ID card & orbital skills galaxy',
+      'Modular data-driven React architecture',
+    ],
+    liveUrl: 'https://my-portfolio-beta-lime-q6w7d5teuw.vercel.app/',
+    githubUrl: 'https://github.com/Astha74550/my-portfolio',
+  },
   {
-    index: '02',
+    index: '03',
     title: 'Car Race Game',
     subtitle: 'Interactive Browser Game',
     status: 'Live Prototype',
@@ -126,23 +142,7 @@ const PROJECTS_DATA = [
     liveUrl: 'https://astha74550.github.io/Car-race-game/',
     githubUrl: 'https://github.com/Astha74550/Car-race-game',
   },
-  {
-    index: '03',
-    title: 'Astha Portfolio',
-    subtitle: 'Portal-Themed Personal Site',
-    status: 'Completed',
-    accent: '#818cf8',
-    tech: ['React', 'Vite', 'Tailwind CSS', 'Web Audio API'],
-    summary:
-      'This cinematic 2026-style portfolio featuring a scroll-triggered portal zoom, floating bubble hub, cosmic burst transitions, and 3D interactive cards.',
-    highlights: [
-      'Scroll-linked portal hub with particle bursts',
-      '3D holographic ID card & orbital skills galaxy',
-      'Modular data-driven React architecture',
-    ],
-    liveUrl: '#',
-    githubUrl: '#',
-  },
+  
   {
     index: '04',
     title: 'FADEL clothing',
